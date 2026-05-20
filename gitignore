@@ -1,0 +1,7 @@
+# Ignore BrainVision raw data files
+*.eeg
+*.vhdr
+*.vmrk
+
+# Ignore Mac system files (if applicable)
+.DS_Store
